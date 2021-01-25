@@ -1,6 +1,6 @@
 # JarvisAI
 
-***Last Updated: 24 January, 2021***
+***Last Updated: 24 Jan, 2021***
 
  1. What is Jarvis Ai?
  2. Prerequisite
