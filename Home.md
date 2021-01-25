@@ -1,6 +1,3 @@
-Welcome to the Jarvis_AI wiki!
-
-
 # JarvisAI
 
 ***Last Updated: 24 January, 2021***
@@ -56,6 +53,12 @@ The functionality is cleared by methods name.  You can check the code for exampl
 import JarvisAI
 obj = JarvisAI.JarvisAssistant()
 response = obj.mic_input()
+```
+
+**_Note:_** _First of all setup initial settings of the project by calling setup function._
+
+```
+res = obj.setup()
 ```
 
 1. res = obj.mic_input(lang='en')
